@@ -2,7 +2,7 @@ Sẹo lồi là một trong những vấn đề gây ra rất nhiều sự tự 
 
 **I. Tại sao hành tây giúp loại bỏ được các vết sẹo lồi hiệu quả**
 
-Hành tây là một trong những nguyên liệu không thể thiếu trong căn bếp của mỗi gia đình, tuy nhiên bạn có tin rằng nguyên liệu này có thể giúp loại bỏ hiệu quả các vết **[sẹo lồi](https://xoaseothammy.vn/cach-tri-seo-loi-tai-nha/)** trên da vô cùng hiệu quả? Sự thực đúng là như vậy. Trên thực tế, hành tây chứa nhiều tinh chất giúp bạn ngăn chặn quá trình tăng sinh quá mức collagen một cách hiệu quả. Đây là nguyên nhân chính khiến các vết sẹo lồi xuất hiện trên cơ thể của bạn.
+Hành tây là một trong những nguyên liệu không thể thiếu trong căn bếp của mỗi gia đình, tuy nhiên bạn có tin rằng nguyên liệu này có thể giúp loại bỏ hiệu quả các **[vết sẹo lồi](https://xoaseothammy.vn/cach-tri-seo-loi-tai-nha/)** trên da vô cùng hiệu quả? Sự thực đúng là như vậy. Trên thực tế, hành tây chứa nhiều tinh chất giúp bạn ngăn chặn quá trình tăng sinh quá mức collagen một cách hiệu quả. Đây là nguyên nhân chính khiến các vết sẹo lồi xuất hiện trên cơ thể của bạn.
 
 ![trị sẹo lồi bằng hành tây](https://uphinh.org/images/2019/08/22/hanhtay_ljwf.jpg)
 
