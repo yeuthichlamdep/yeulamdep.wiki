@@ -21,19 +21,19 @@ Với những công dụng đã được chúng tôi giới thiệu tới bạn 
 
 Để loại bỏ hiệu quả các vết sẹo lõm bằng rau má, bạn cần thực hiện theo các bước sau đây:
 
--          Trước hết, bạn loại bỏ hết bụi bẩn, tế bào chết trên da bằng nước sạch
--          Tiếp theo, bạn lấy hỗn hợp trên thoa đều lên vùng da bị sẹo và massage khoảng 15 đến 20 phút
--          Cuối cùng, bạn rửa sạch hỗn hợp trên da bằng nước sạch, sau đó thực hiện các công việc trong ngày bình thường.
--          Với phương pháp này, bạn hoàn toàn có thể loại bỏ các vết sẹo rỗ lõm trên cơ thể chỉ sau 1 đến 2 tuần điều trj, giúp trả lại cho bạn một làn da sáng mịn, không còn dấu hiệu của các vết **[sẹo rỗ](https://xoaseothammy.vn/cach-tri-seo-ro-lom-lau-nam/)**, lõm đáng ghét.
+- Trước hết, bạn loại bỏ hết bụi bẩn, tế bào chết trên da bằng nước sạch
+- Tiếp theo, bạn lấy hỗn hợp trên thoa đều lên vùng da bị sẹo và massage khoảng 15 đến 20 phút
+- Cuối cùng, bạn rửa sạch hỗn hợp trên da bằng nước sạch, sau đó thực hiện các công việc trong ngày bình thường.
+- Với phương pháp này, bạn hoàn toàn có thể loại bỏ các vết sẹo rỗ lõm trên cơ thể chỉ sau 1 đến 2 tuần điều trj, giúp trả lại cho bạn một làn da sáng mịn, không còn dấu hiệu của các vết **[sẹo rỗ](https://xoaseothammy.vn/cach-tri-seo-ro-lom-lau-nam/)**, lõm đáng ghét.
 
 **2.  Trị sẹo lõm bằng rau má kết hợp với mật ong.**
 
 Mật ong được cho là một trong những nguyên liệu giúp điều trị và loại bỏ hiệu quả các vấn đề liên quan đến sẹo lõm, cũng như rau má, đây là một trong những thành phần ổn định các tế bào collagen trên da hiệu quả. Nếu kết hợp giữa rau má và mật ong để điều trị sẹo lõm, bạn sẽ có cho mình một hỗn hợp loại bỏ sẹo tuyệt vời đó.
 
--          Trước hết, cũng như phương pháp trên, bạn loại bỏ những tế bào chết trên da, cũng như các tế bào chết trên vết sẹo bằng nước sạch
--          Tiếp theo, bạn giã nát rau má lấy nước cốt và hòa cùng với mật ong
--          Lấy hỗn hợp trên thoa đều lên vùng da sẹo và thoa đều khoảng 15 đến 20 phút thì dừng lại.
--          Cuối cùng, bạn rửa sạch vùng da bị sẹo với nước mát thực hiện các công việc trong ngày bình thường.
+- Trước hết, cũng như phương pháp trên, bạn loại bỏ những tế bào chết trên da, cũng như các tế bào chết trên vết sẹo bằng nước sạch
+- Tiếp theo, bạn giã nát rau má lấy nước cốt và hòa cùng với mật ong
+- Lấy hỗn hợp trên thoa đều lên vùng da sẹo và thoa đều khoảng 15 đến 20 phút thì dừng lại.
+- Cuối cùng, bạn rửa sạch vùng da bị sẹo với nước mát thực hiện các công việc trong ngày bình thường.
 
 Trên đây là tổng hợp các phương pháp giúp bạn điều trị hiệu quả các vết sẹo rỗ lõm bằng rau má, tuy nhiên bạn hoàn toàn có thể sử dụng phương pháp trị sẹo nhanh hơn, giúp loại bỏ nhanh các vết sẹo chỉ sau 1 lần điều trị.
 
